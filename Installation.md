@@ -2,6 +2,10 @@
 
 *Coming soon*
 
+# Prebuild release (all distros, binary only)
+
+Download the binary and copy it to a place in your `$PATH` from https://github.com/alexcoder04/kherson/releases/latest
+
 # Arch Linux (PKGBUILD)
 
 ```sh
