@@ -4,8 +4,16 @@
 
 # Arch Linux (PKGBUILD)
 
-*Coming soon*
+```sh
+wget "https://raw.githubusercontent.com/alexcoder04/kherson/main/PKGBUILD"
+makepkg -si
+```
 
 # Other Distros (Make)
 
-*Coming soon*
+```sh
+git clone "https://github.com/alexcoder04/kherson.git"
+cd kherson
+make
+sudo make install
+```
