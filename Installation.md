@@ -21,3 +21,5 @@ cd kherson
 make
 sudo make install
 ```
+
+# -> *proceed here* -> [set up](https://github.com/alexcoder04/kherson/wiki/Setting-Up)
