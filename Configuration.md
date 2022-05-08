@@ -1,6 +1,6 @@
 # General
 
-Configuration is done with [yaml](https://yaml.org/) a human- and machine-friendly markup language.
+Configuration is done with [yaml](https://yaml.org/), a human- and machine-friendly markup language.
 
 The config file is located at `$XDG_CONFIG_HOME/kherson/config.yml`
 
@@ -45,7 +45,7 @@ Possible values: any string
 
 Text color of the block.
 
-Possible values: any color in hex notation ("#123456") / color reference ("*red"). If color reference is used, the repective color is loaded from the Colors section.
+Possible values: any color in hex notation (`#123456`) / color reference (`*red`). If color reference is used, the repective color is loaded from the Colors section.
 
 ## BackgroundColor
 
@@ -67,10 +67,10 @@ Possible values: any string.
 
 ## Command
 
-Command that is executed to get the block text. The output lines are read like by i3blocks:
+Command that is executed to get the block text. The output lines are read similar to i3blocks:
 
 ```text
-Block text
+Block text (full_text)
 -ignored-
 ForegroundColor
 BackgroundColor
@@ -82,7 +82,7 @@ Possible values: any executable on your system.
 
 Command-line arguments that are passed to the command.
 
-Possible values: an array of any strings.
+Possible values: any array of any strings.
 
 ## Interval
 
@@ -94,13 +94,13 @@ Possible values: any positive integer.
 
 Whether i3bar should format the output using markup.
 
-Possible values: "none" / "pango"
+Possible values: `none` / `pango`
 
 ## Signal
 
 Number of signal (`SIGRTMIN+n`) that can be sent to kherson to reload the block.
 
-Possible values: 1-15
+Possible values: `1`-`15`
 
 # Colors
 
