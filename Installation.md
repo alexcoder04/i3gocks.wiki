@@ -1,15 +1,16 @@
 # Arch Linux (AUR)
 
-*Coming soon*
+Install using your favourite AUR helper (like [paru](https://github.com/Morganamilo/paru)). The package name is `kherson`.
 
 # Prebuild release (all distros, binary only)
 
-Download the binary and copy it to a place in your `$PATH` from https://github.com/alexcoder04/kherson/releases/latest
+Download the binary from https://github.com/alexcoder04/kherson/releases/latest and copy it to a place in your `$PATH`.
 
 # Arch Linux (PKGBUILD)
 
 ```sh
-wget "https://raw.githubusercontent.com/alexcoder04/kherson/main/PKGBUILD"
+git clone "https://aur.archlinux.org/kherson.git"
+cd kherson
 makepkg -si
 ```
 
