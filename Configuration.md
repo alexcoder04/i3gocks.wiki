@@ -29,7 +29,7 @@ Colors:
    Post: " "                   # default: ""
    Command: "date"
    Args: ["+%d.%m.%Y - %R:%S"] # default: []
-   Interval: 1                 # default: 0
+   Interval: 1                 # default: 1
    Markup: "none"              # default: "none"
    Signal: 2                   # default: 0
 
