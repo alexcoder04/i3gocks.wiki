@@ -1,6 +1,6 @@
 # Arch Linux (AUR)
 
-Install using your favourite AUR helper (like [paru](https://github.com/Morganamilo/paru)). The package name is `kherson`.
+Install using your favourite AUR helper (like [paru](https://github.com/Morganamilo/paru)). The package name is `kherson` (https://aur.archlinux.org/packages/kherson).
 
 # Prebuild release (all distros, binary only)
 
